@@ -1,0 +1,86 @@
+import { BlogPost } from "@/types";
+
+export const blogPosts: BlogPost[] = [
+  {
+    slug: "how-much-does-it-cost-to-ship-a-car",
+    title: "How Much Does It Cost to Ship a Car? Complete 2024 Price Guide",
+    excerpt:
+      "Understand the real cost of shipping your vehicle in 2024. Learn about the factors that affect pricing, average costs by distance, and how to get the best deal.",
+    content: "",
+    author: "Champion Shipping Team",
+    publishedAt: "2024-01-15",
+    updatedAt: "2024-06-01",
+    category: "Cost Guide",
+    tags: ["car shipping cost", "auto transport price", "vehicle shipping rates"],
+    featuredImage: "/blog/car-shipping-cost.jpg",
+    readTime: 8,
+    featured: true,
+  },
+  {
+    slug: "broker-vs-carrier-auto-transport",
+    title: "Auto Transport Broker vs. Carrier: What's the Difference?",
+    excerpt:
+      "Should you book with a broker or carrier directly? Discover the key differences, pros and cons of each, and why most customers choose a licensed broker.",
+    content: "",
+    author: "Champion Shipping Team",
+    publishedAt: "2024-02-10",
+    category: "Broker vs Carrier",
+    tags: ["auto transport broker", "carrier", "vehicle shipping"],
+    featuredImage: "/blog/broker-vs-carrier.jpg",
+    readTime: 6,
+    featured: true,
+  },
+  {
+    slug: "how-to-prepare-your-car-for-shipping",
+    title: "How to Prepare Your Car for Shipping: 12 Essential Steps",
+    excerpt:
+      "Before your vehicle is picked up, follow these 12 expert steps to prepare your car for transport and avoid damages, delays, or extra fees.",
+    content: "",
+    author: "Champion Shipping Team",
+    publishedAt: "2024-03-05",
+    category: "Tips",
+    tags: ["prepare car for shipping", "auto transport tips", "vehicle prep"],
+    featuredImage: "/blog/prepare-car-shipping.jpg",
+    readTime: 7,
+  },
+  {
+    slug: "open-vs-enclosed-auto-transport",
+    title: "Open vs. Enclosed Auto Transport: Which Is Right for You?",
+    excerpt:
+      "Learn the key differences between open and enclosed car shipping, when each option makes sense, and which delivers the best value for your vehicle.",
+    content: "",
+    author: "Champion Shipping Team",
+    publishedAt: "2024-03-20",
+    category: "Car Shipping",
+    tags: ["open transport", "enclosed transport", "auto shipping options"],
+    featuredImage: "/blog/open-vs-enclosed.jpg",
+    readTime: 5,
+    featured: true,
+  },
+  {
+    slug: "moving-to-another-state-ship-your-car",
+    title: "Moving to Another State? Here's Why You Should Ship Your Car",
+    excerpt:
+      "Planning a long-distance move? Discover why shipping your car is safer, cheaper, and less stressful than driving it yourself across the country.",
+    content: "",
+    author: "Champion Shipping Team",
+    publishedAt: "2024-04-12",
+    category: "Moving",
+    tags: ["moving out of state", "relocating", "car shipping"],
+    featuredImage: "/blog/moving-state.jpg",
+    readTime: 6,
+  },
+  {
+    slug: "military-pcs-auto-transport-guide",
+    title: "Military PCS Auto Transport: Complete Guide for Service Members",
+    excerpt:
+      "Are you PCSing? This comprehensive guide covers everything military members need to know about shipping their vehicles during a Permanent Change of Station.",
+    content: "",
+    author: "Champion Shipping Team",
+    publishedAt: "2024-05-08",
+    category: "Car Shipping",
+    tags: ["military PCS", "military auto transport", "PCS car shipping"],
+    featuredImage: "/blog/military-pcs.jpg",
+    readTime: 9,
+  },
+];
